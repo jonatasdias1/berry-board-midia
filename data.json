@@ -25,46 +25,6 @@
    ]
   },
   {
-   "id": "I8",
-   "date": "2026-12-02",
-   "title": "Fibre, but make it dessert",
-   "format": "Carousel",
-   "published": false,
-   "caption": "Everyone is talking fibre. Nobody says it can taste like dessert 🍌\nGranola for the crunch, fruit for the colour, açaí at the base.\n#oakberrych #respecttheoak #fibermaxxing #acai #healthydessert",
-   "media": [
-    {
-     "img": "m/i8_994abbf456_01.jpg",
-     "thumb": "m/i8_994abbf456_01_t.jpg",
-     "w": 1080,
-     "h": 1440
-    },
-    {
-     "img": "m/i8_994abbf456_02.jpg",
-     "thumb": "m/i8_994abbf456_02_t.jpg",
-     "w": 1080,
-     "h": 1440
-    },
-    {
-     "img": "m/i8_994abbf456_03.jpg",
-     "thumb": "m/i8_994abbf456_03_t.jpg",
-     "w": 1080,
-     "h": 1440
-    },
-    {
-     "img": "m/i8_994abbf456_04.jpg",
-     "thumb": "m/i8_994abbf456_04_t.jpg",
-     "w": 1080,
-     "h": 1440
-    },
-    {
-     "img": "m/i8_994abbf456_05.jpg",
-     "thumb": "m/i8_994abbf456_05_t.jpg",
-     "w": 1080,
-     "h": 1440
-    }
-   ]
-  },
-  {
    "id": "TY10",
    "date": "2026-12-02",
    "title": "OAKBERRY 10 YEARS · 6 DEC",
@@ -115,61 +75,11 @@
    ]
   },
   {
-   "id": "UE5",
-   "date": "2026-12-04",
-   "title": "Uber Eats · BOWL CITY Switzerland",
-   "format": "Reel",
-   "published": false,
-   "caption": "From Zürich to Basel, your bowl travels the whole country. 💜\nOrder Oakberry on Uber Eats.\n#oakberrych #respecttheoak #ubereats #acaibowl #switzerland",
-   "media": [
-    {
-     "img": "m/ue5_0bbe848adb_01.jpg",
-     "thumb": "m/ue5_0bbe848adb_01_t.jpg",
-     "w": 1080,
-     "h": 1920,
-     "video": "m/ue5_0bbe848adb_01.mp4"
-    }
-   ]
-  },
-  {
-   "id": "SW01",
-   "date": "2026-12-07",
-   "title": "ADD SOME COLOUR.",
-   "format": "Reel",
-   "published": false,
-   "caption": "Add some colour to your day. 💜\nBanana, granola and peanut butter, layered with our açaí.\n#oakberrych #respecttheoak #acaibowl #acai #switzerland",
-   "media": [
-    {
-     "img": "m/sw01_4fc463f3f2_01.jpg",
-     "thumb": "m/sw01_4fc463f3f2_01_t.jpg",
-     "w": 1080,
-     "h": 1920,
-     "video": "m/sw01_4fc463f3f2_01.mp4"
-    }
-   ]
-  },
-  {
-   "id": "JB02",
-   "date": "2026-12-18",
-   "title": "NOT A MORNING PERSON. A BOWL PERSON.",
-   "format": "Post",
-   "published": false,
-   "caption": "6:45 hits different when there's an Original Bowl waiting. Granola, peanut butter, banana, açaí.\nTag the friend who needs this before 9.\n\n#oakberrych #respecttheoak #morningroutine #acaibowl #breakfastideas",
-   "media": [
-    {
-     "img": "m/jb02_b23adfdc71_01.jpg",
-     "thumb": "m/jb02_b23adfdc71_01_t.jpg",
-     "w": 1080,
-     "h": 1440
-    }
-   ]
-  },
-  {
    "id": "JB01",
-   "date": "2026-12-19",
+   "date": "2026-12-18",
    "title": "WHAT'S REALLY IN YOUR BOWL?",
    "format": "Carousel",
-   "published": false,
+   "published": true,
    "caption": "Ever wondered what's actually in there? Layer by layer: açaí, two scoops of whey, peanut butter, paçoca, granola and blueberries. Together, 65g of protein in one Founder's Bowl.\nSend this to your gym buddy.\n\n#oakberrych #respecttheoak #proteinbowl #wheyprotein #acaibowl",
    "media": [
     {
@@ -211,6 +121,22 @@
     {
      "img": "m/jb01_7e0da3e055_07.jpg",
      "thumb": "m/jb01_7e0da3e055_07_t.jpg",
+     "w": 1080,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "id": "JB02",
+   "date": "2026-12-19",
+   "title": "NOT A MORNING PERSON. A BOWL PERSON.",
+   "format": "Post",
+   "published": false,
+   "caption": "6:45 hits different when there's an Original Bowl waiting. Granola, peanut butter, banana, açaí.\nTag the friend who needs this before 9.\n\n#oakberrych #respecttheoak #morningroutine #acaibowl #breakfastideas",
+   "media": [
+    {
+     "img": "m/jb02_b23adfdc71_01.jpg",
+     "thumb": "m/jb02_b23adfdc71_01_t.jpg",
      "w": 1080,
      "h": 1440
     }
@@ -541,5 +467,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T12:31Z"
+ "updated": "2026-12-18T12:40Z"
 }
