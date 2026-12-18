@@ -1,0 +1,545 @@
+{
+ "client": "Oakberry Switzerland",
+ "handle": "@oakberrych",
+ "updated": "2026-12-18T12:23Z",
+ "items": [
+  {
+   "id": "SW06",
+   "date": "2026-12-01",
+   "title": "WHEN'S YOUR OAKBERRY MOMENT?",
+   "format": "Story",
+   "published": true,
+   "caption": "",
+   "media": [
+    {
+     "img": "m/sw06_01.jpg",
+     "thumb": "m/sw06_01_t.jpg",
+     "w": 1080,
+     "h": 1920
+    },
+    {
+     "img": "m/sw06_02.jpg",
+     "thumb": "m/sw06_02_t.jpg",
+     "w": 1080,
+     "h": 1920
+    }
+   ]
+  },
+  {
+   "id": "I8",
+   "date": "2026-12-02",
+   "title": "Fibre, but make it dessert",
+   "format": "Carousel",
+   "published": false,
+   "caption": "Everyone is talking fibre. Nobody says it can taste like dessert 🍌\nGranola for the crunch, fruit for the colour, açaí at the base.\n#oakberrych #respecttheoak #fibermaxxing #acai #healthydessert",
+   "media": [
+    {
+     "img": "m/i8_01.jpg",
+     "thumb": "m/i8_01_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/i8_02.jpg",
+     "thumb": "m/i8_02_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/i8_03.jpg",
+     "thumb": "m/i8_03_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/i8_04.jpg",
+     "thumb": "m/i8_04_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/i8_05.jpg",
+     "thumb": "m/i8_05_t.jpg",
+     "w": 1080,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "id": "TY10",
+   "date": "2026-12-02",
+   "title": "OAKBERRY 10 YEARS · 6 DEC",
+   "format": "Carousel",
+   "published": true,
+   "caption": "10 years of Oakberry 💜 We're celebrating on 6 December.\n\nEvery Oakberry in Switzerland: 20% off on all products from 15:00 to 18:00.*\nOakberry Zurich: live DJ and exclusive gifts from 17:00 to 21:00.\n\n*In-store only. Not valid on delivery orders.\n\n#oakberrych #respecttheoak #oakberry10years #zurich #acaibowl",
+   "media": [
+    {
+     "img": "m/ty10_01.jpg",
+     "thumb": "m/ty10_01_t.jpg",
+     "w": 400,
+     "h": 500
+    },
+    {
+     "img": "m/ty10_02.jpg",
+     "thumb": "m/ty10_02_t.jpg",
+     "w": 480,
+     "h": 600
+    },
+    {
+     "img": "m/ty10_03.jpg",
+     "thumb": "m/ty10_03_t.jpg",
+     "w": 480,
+     "h": 600
+    }
+   ]
+  },
+  {
+   "id": "SW09",
+   "date": "2026-12-03",
+   "title": "WHAT I ORDERED / WHERE I WENT / WHAT I DID",
+   "format": "Story",
+   "published": false,
+   "caption": "",
+   "media": [
+    {
+     "img": "m/sw09_01.jpg",
+     "thumb": "m/sw09_01_t.jpg",
+     "w": 1080,
+     "h": 1920
+    },
+    {
+     "img": "m/sw09_02.jpg",
+     "thumb": "m/sw09_02_t.jpg",
+     "w": 1080,
+     "h": 1920
+    }
+   ]
+  },
+  {
+   "id": "UE5",
+   "date": "2026-12-04",
+   "title": "Uber Eats · BOWL CITY Switzerland",
+   "format": "Reel",
+   "published": false,
+   "caption": "From Zürich to Basel, your bowl travels the whole country. 💜\nOrder Oakberry on Uber Eats.\n#oakberrych #respecttheoak #ubereats #acaibowl #switzerland",
+   "media": [
+    {
+     "img": "m/ue5_01.jpg",
+     "thumb": "m/ue5_01_t.jpg",
+     "w": 1080,
+     "h": 1920,
+     "video": "m/ue5_01.mp4"
+    }
+   ]
+  },
+  {
+   "id": "SW01",
+   "date": "2026-12-07",
+   "title": "ADD SOME COLOUR.",
+   "format": "Reel",
+   "published": false,
+   "caption": "Add some colour to your day. 💜\nBanana, granola and peanut butter, layered with our açaí.\n#oakberrych #respecttheoak #acaibowl #acai #switzerland",
+   "media": [
+    {
+     "img": "m/sw01_01.jpg",
+     "thumb": "m/sw01_01_t.jpg",
+     "w": 1080,
+     "h": 1920,
+     "video": "m/sw01_01.mp4"
+    }
+   ]
+  },
+  {
+   "id": "JB02",
+   "date": "2026-12-18",
+   "title": "NOT A MORNING PERSON. A BOWL PERSON.",
+   "format": "Post",
+   "published": false,
+   "caption": "6:45 hits different when there's an Original Bowl waiting. Granola, peanut butter, banana, açaí.\nTag the friend who needs this before 9.\n\n#oakberrych #respecttheoak #morningroutine #acaibowl #breakfastideas",
+   "media": [
+    {
+     "img": "m/jb02_01.jpg",
+     "thumb": "m/jb02_01_t.jpg",
+     "w": 1080,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "id": "JB01",
+   "date": "2026-12-19",
+   "title": "WHAT'S REALLY IN YOUR BOWL?",
+   "format": "Carousel",
+   "published": false,
+   "caption": "Ever wondered what's actually in there? Layer by layer: açaí, two scoops of whey, peanut butter, paçoca, granola and blueberries. Together, 65g of protein in one Founder's Bowl.\nSend this to your gym buddy.\n\n#oakberrych #respecttheoak #proteinbowl #wheyprotein #acaibowl",
+   "media": [
+    {
+     "img": "m/jb01_01.jpg",
+     "thumb": "m/jb01_01_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/jb01_02.jpg",
+     "thumb": "m/jb01_02_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/jb01_03.jpg",
+     "thumb": "m/jb01_03_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/jb01_04.jpg",
+     "thumb": "m/jb01_04_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/jb01_05.jpg",
+     "thumb": "m/jb01_05_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/jb01_06.jpg",
+     "thumb": "m/jb01_06_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/jb01_07.jpg",
+     "thumb": "m/jb01_07_t.jpg",
+     "w": 1080,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "id": "SW07",
+   "date": "2026-12-21",
+   "title": "ADD TO BOWL",
+   "format": "Reel",
+   "published": false,
+   "caption": "Açaí, granola, peanut butter and strawberries. Every layer has its job. 💜\n#oakberrych #respecttheoak #acaibowl #peanutbutter #switzerland",
+   "media": [
+    {
+     "img": "m/sw07_01.jpg",
+     "thumb": "m/sw07_01_t.jpg",
+     "w": 1080,
+     "h": 1920,
+     "video": "m/sw07_01.mp4"
+    }
+   ]
+  },
+  {
+   "id": "PS01",
+   "date": "2026-12-22",
+   "title": "HIGH PROTEIN COLLECTION · LAUNCH",
+   "format": "Reel",
+   "published": false,
+   "caption": "Meet the High Protein Collection. 💜\nFour new protein shakes made with Oakberry whey and almond milk: Peanut Butter 52g, Hazelnut Choco 38g, Pistachio Cream 36g and Kiwi & Mango 35g.\n\n#oakberrych #respecttheoak #proteinshake #wheyprotein #highprotein",
+   "media": [
+    {
+     "img": "m/ps01_01.jpg",
+     "thumb": "m/ps01_01_t.jpg",
+     "w": 720,
+     "h": 1280,
+     "video": "m/ps01_01.mp4"
+    }
+   ]
+  },
+  {
+   "id": "PS02",
+   "date": "2026-12-29",
+   "title": "HAZELNUT CHOCO · 38G",
+   "format": "Reel",
+   "published": false,
+   "caption": "Hazelnut choco cream, banana, whey protein and almond milk. 38g of protein that tastes like dessert. 🍫\n\n#oakberrych #respecttheoak #proteinshake #hazelnut #wheyprotein",
+   "media": [
+    {
+     "img": "m/ps02_01.jpg",
+     "thumb": "m/ps02_01_t.jpg",
+     "w": 720,
+     "h": 1280,
+     "video": "m/ps02_01.mp4"
+    }
+   ]
+  },
+  {
+   "id": "W4",
+   "date": "2027-01-05",
+   "title": "Winter routine in 3 steps",
+   "format": "Carousel",
+   "published": false,
+   "caption": "Winter routine. Three easy habits, no resolutions 💜\n1 Move a little, every day\n2 Eat colour\n3 Don't do anything alone\n#oakberrych #respecttheoak #healthyhabits #winterroutine #wellness",
+   "media": [
+    {
+     "img": "m/w4_01.jpg",
+     "thumb": "m/w4_01_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/w4_02.jpg",
+     "thumb": "m/w4_02_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/w4_03.jpg",
+     "thumb": "m/w4_03_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/w4_04.jpg",
+     "thumb": "m/w4_04_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/w4_05.jpg",
+     "thumb": "m/w4_05_t.jpg",
+     "w": 1080,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "id": "W1",
+   "date": "2027-01-08",
+   "title": "Wrapped up. Topped up.",
+   "format": "Reel",
+   "published": false,
+   "caption": "Wrapped up. Topped up 💜\nNot just açaí, it's OAKBERRY.\n#oakberrych #respecttheoak #acaibowl #healthyroutine #cozyathome",
+   "media": [
+    {
+     "img": "m/w1_01.jpg",
+     "thumb": "m/w1_01_t.jpg",
+     "w": 1080,
+     "h": 1920,
+     "video": "m/w1_01.mp4"
+    },
+    {
+     "img": "m/w1_02.jpg",
+     "thumb": "m/w1_02_t.jpg",
+     "w": 1080,
+     "h": 1117
+    }
+   ]
+  },
+  {
+   "id": "PS03",
+   "date": "2027-01-14",
+   "title": "PEANUT BUTTER · 52G",
+   "format": "Carousel",
+   "published": false,
+   "caption": "The strongest one in the collection. Peanut butter, Paçoca Zero, whey protein and almond milk: 52g of protein in one shake. 🥜\n\n#oakberrych #respecttheoak #proteinshake #peanutbutter #gymfuel",
+   "media": [
+    {
+     "img": "m/ps03_01.jpg",
+     "thumb": "m/ps03_01_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/ps03_02.jpg",
+     "thumb": "m/ps03_02_t.jpg",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "img": "m/ps03_03.jpg",
+     "thumb": "m/ps03_03_t.jpg",
+     "w": 1080,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "id": "PS04",
+   "date": "2027-01-22",
+   "title": "PISTACHIO CREAM · 36G",
+   "format": "Reel",
+   "published": false,
+   "caption": "Pistachio cream, whey protein and almond milk. 36g of protein, smooth from the first sip. 💚\n\n#oakberrych #respecttheoak #proteinshake #pistachio #postworkout",
+   "media": [
+    {
+     "img": "m/ps04_01.jpg",
+     "thumb": "m/ps04_01_t.jpg",
+     "w": 720,
+     "h": 1280,
+     "video": "m/ps04_01.mp4"
+    }
+   ]
+  },
+  {
+   "id": "PS05",
+   "date": "2027-01-26",
+   "title": "KIWI & MANGO · 35G",
+   "format": "Carousel",
+   "published": false,
+   "caption": "Kiwi, mango purée, whey protein and almond milk. 35g of protein in the lightest shake of the collection. 🥭\n\n#oakberrych #respecttheoak #proteinshake #mango #healthyhabits",
+   "media": [
+    {
+     "img": "m/ps05_01.jpg",
+     "thumb": "m/ps05_01_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps05_02.jpg",
+     "thumb": "m/ps05_02_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps05_03.jpg",
+     "thumb": "m/ps05_03_t.jpg",
+     "w": 1080,
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "id": "PS06",
+   "date": "2027-01-29",
+   "title": "HAZELNUT CHOCO · 38G",
+   "format": "Carousel",
+   "published": false,
+   "caption": "Your pilates break, sorted. Hazelnut choco cream, banana, whey protein and almond milk: 38g of protein. 🍫\n\n#oakberrych #respecttheoak #proteinshake #pilates #wheyprotein",
+   "media": [
+    {
+     "img": "m/ps06_01.jpg",
+     "thumb": "m/ps06_01_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps06_02.jpg",
+     "thumb": "m/ps06_02_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps06_03.jpg",
+     "thumb": "m/ps06_03_t.jpg",
+     "w": 1080,
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "id": "PS07",
+   "date": "2027-02-02",
+   "title": "KIWI & MANGO · 35G",
+   "format": "Reel",
+   "published": false,
+   "caption": "Fruit market run, shake in hand. Kiwi, mango purée, whey protein and almond milk: 35g of protein. 🥝\n\n#oakberrych #respecttheoak #proteinshake #mango #wheyprotein",
+   "media": [
+    {
+     "img": "m/ps07_01.jpg",
+     "thumb": "m/ps07_01_t.jpg",
+     "w": 720,
+     "h": 1280,
+     "video": "m/ps07_01.mp4"
+    }
+   ]
+  },
+  {
+   "id": "PS08",
+   "date": "2027-02-05",
+   "title": "PISTACHIO CREAM · 36G",
+   "format": "Carousel",
+   "published": false,
+   "caption": "Pistachio cream, whey protein and almond milk. 36g of protein for after the mat. 💚\n\n#oakberrych #respecttheoak #proteinshake #pistachio #postworkout",
+   "media": [
+    {
+     "img": "m/ps08_01.jpg",
+     "thumb": "m/ps08_01_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps08_02.jpg",
+     "thumb": "m/ps08_02_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps08_03.jpg",
+     "thumb": "m/ps08_03_t.jpg",
+     "w": 1080,
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "id": "PS09",
+   "date": "2027-02-09",
+   "title": "FOUR SHAKES. ONE COLLECTION.",
+   "format": "Carousel",
+   "published": false,
+   "caption": "Four shakes. One collection.\nPeanut Butter 52g, Hazelnut Choco 38g, Pistachio Cream 36g, Kiwi & Mango 35g.\nWhich one is yours? Tell us in the comments. 💜\n\n#oakberrych #respecttheoak #proteinshake #highprotein #wheyprotein",
+   "media": [
+    {
+     "img": "m/ps09_01.jpg",
+     "thumb": "m/ps09_01_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps09_02.jpg",
+     "thumb": "m/ps09_02_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps09_03.jpg",
+     "thumb": "m/ps09_03_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps09_04.jpg",
+     "thumb": "m/ps09_04_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps09_05.jpg",
+     "thumb": "m/ps09_05_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps09_06.jpg",
+     "thumb": "m/ps09_06_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps09_07.jpg",
+     "thumb": "m/ps09_07_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps09_08.jpg",
+     "thumb": "m/ps09_08_t.jpg",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "img": "m/ps09_09.jpg",
+     "thumb": "m/ps09_09_t.jpg",
+     "w": 1080,
+     "h": 1350
+    }
+   ]
+  }
+ ]
+}

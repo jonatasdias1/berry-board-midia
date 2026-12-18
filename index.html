@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Oakberry Switzerland content calendar</title>
+<meta name="claude:search" content="A content calendar for an Instagram account showing every approved post, reel, carousel and story by date. Hover a day to preview the piece large, or tap it on a phone to open it full screen with all slides and the caption. Month grid, Gantt-style timeline by format, and a list view, on soft grey cards with purple accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800;900&display=swap">
+<style>
+:root{--bg:#F1F2F6;--card:#FFFFFF;--soft:#F1F2F6;--soft-2:#F6F6FA;--line:#E6E7EE;--ink:#17162B;--ink-bg:#17162B;--muted:#878CA0;--track:#EEEEF4;--acai:#7267EF;--acai-dk:#5B50E0;--acai-soft:#EEEDFD;--lime:#D9F36B;--ok:#1E9E6A;--ok-soft:#E3F6EE;--r:24px;--sans:"Mulish","Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light}
+html[data-mode=dark]{--bg:#0F1020;--card:#1A1B2E;--soft:#25273F;--soft-2:#22243A;--line:#2B2D46;--ink:#F2F2FA;--ink-bg:#08081A;--muted:#9A9DB4;--track:#2C2E48;--acai-soft:#2B2755;--ok-soft:#163A2D;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:clip}
+button{font:inherit;color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:22px clamp(14px,3vw,32px) 48px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:44px;height:44px;border-radius:14px;background:var(--acai);display:grid;place-items:center;color:#fff;font-weight:900;font-size:.9rem;letter-spacing:.02em}
+.brand b{display:block;font-weight:900;font-size:1.05rem;letter-spacing:.02em}
+.brand small{color:var(--muted);font-size:.82rem}
+.pill{appearance:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 15px;min-height:40px;font-size:.85rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.pill:hover{border-color:var(--acai);color:var(--acai)}
+.pill[aria-pressed=true]{background:var(--acai);border-color:var(--acai);color:#fff;box-shadow:0 6px 16px rgba(114,103,239,.28)}
+.pill:focus-visible,.ev:focus-visible,.li:focus-visible,.gd:focus-visible{outline:2px solid var(--acai);outline-offset:2px}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-bottom:18px}
+.c{background:var(--card);border-radius:var(--r);padding:20px 22px}
+.hero h1{margin:0;font-size:clamp(1.7rem,3vw,2.5rem);font-weight:400;letter-spacing:-.02em;line-height:1.1}
+.hero h1 b{font-weight:900}
+.hero p{margin:8px 0 0;color:var(--muted);font-size:.92rem}
+.kp{display:flex;gap:26px;margin-top:18px;flex-wrap:wrap}
+.kp div b{display:block;font-size:2rem;font-weight:900;line-height:1}
+.kp div span{color:var(--muted);font-size:.8rem;font-weight:600}
+.next{background:var(--ink-bg);color:#fff;display:flex;gap:16px;align-items:center;cursor:pointer;border:0;text-align:left;width:100%}
+.next img{width:92px;aspect-ratio:3/4;object-fit:cover;border-radius:14px;flex:none}
+.next small{color:#B8BACF;font-size:.78rem;font-weight:700}
+.next b{display:block;font-size:1.1rem;font-weight:800;line-height:1.2;margin:4px 0 10px}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;border-radius:999px;padding:3px 10px;background:var(--lime);color:#17162B}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.mnav{display:flex;align-items:center;gap:8px}
+.mnav h2{margin:0 6px;font-size:1.35rem;font-weight:800;min-width:9.5em;text-align:center}
+.round{width:40px;height:40px;border-radius:50%;padding:0;justify-content:center}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:.8rem;font-weight:600;margin-top:12px}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+/* month */
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.dow{font-size:.75rem;font-weight:800;color:var(--muted);text-align:center;padding:4px 0}
+.day{background:var(--card);border-radius:18px;min-height:128px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.day.out{background:transparent;opacity:.45}
+.day.today{box-shadow:inset 0 0 0 2px var(--acai)}
+.day .n{font-size:.8rem;font-weight:800;color:var(--muted)}
+.day.today .n{color:var(--acai)}
+.ev{appearance:none;border:0;padding:0;background:var(--soft-2);border-radius:12px;display:flex;gap:8px;align-items:center;cursor:pointer;text-align:left;width:100%;overflow:hidden}
+.ev img{width:42px;height:56px;object-fit:cover;flex:none;border-radius:10px}
+.ev span{font-size:.74rem;font-weight:700;line-height:1.2;padding-right:6px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ev:hover{background:var(--acai-soft)}
+.fm{font-size:.62rem;font-weight:900;letter-spacing:.03em;display:block;margin-bottom:2px}
+/* timeline */
+.tl{overflow-x:auto;background:var(--card);border-radius:var(--r);padding:16px}
+.tlg{display:grid;gap:0;min-width:900px}
+.tlh{font-size:.7rem;font-weight:800;color:var(--muted);text-align:center;padding:4px 0 8px;border-left:1px solid var(--line)}
+.tlh.we{background:var(--soft-2)}
+.tlh.td{color:var(--acai)}
+.lane{font-size:.8rem;font-weight:800;display:flex;align-items:center;gap:8px;padding-right:10px;position:sticky;left:-16px;background:var(--card);z-index:1}
+.cellt{border-left:1px solid var(--line);border-top:1px solid var(--line);min-height:96px;position:relative;display:flex;align-items:center;justify-content:center;padding:6px 2px}
+.cellt.we{background:var(--soft-2)}
+.gd{appearance:none;border:0;padding:0;background:none;cursor:pointer;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(23,22,43,.16);transition:transform .15s}
+.gd img{display:block;width:100%;max-width:56px;aspect-ratio:3/4;object-fit:cover}
+.gd:hover{transform:scale(1.06)}
+/* list */
+.wk{margin:0 0 18px}
+.wk h3{font-size:.85rem;font-weight:800;color:var(--muted);margin:0 0 10px}
+.lis{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.li{appearance:none;border:0;background:var(--card);border-radius:20px;padding:10px;display:flex;gap:12px;cursor:pointer;text-align:left;width:100%}
+.li img{width:96px;aspect-ratio:3/4;object-fit:cover;border-radius:14px;flex:none}
+.li .d{font-size:.78rem;font-weight:800;color:var(--acai)}
+.li b{display:block;font-size:.95rem;font-weight:800;line-height:1.25;margin:4px 0 8px}
+.st{font-size:.7rem;font-weight:800;border-radius:999px;padding:3px 9px;background:var(--acai-soft);color:var(--acai)}
+.st.pub{background:var(--ok-soft);color:var(--ok)}
+/* hover preview */
+#pv{position:fixed;z-index:30;width:320px;background:var(--card);border-radius:22px;padding:10px;box-shadow:0 24px 60px rgba(23,22,43,.28);pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .12s,transform .12s}
+#pv.on{opacity:1;transform:none}
+#pv .m{border-radius:14px;overflow:hidden;background:var(--soft)}
+#pv img,#pv video{display:block;width:100%;max-height:60vh;object-fit:contain}
+#pv b{display:block;font-weight:800;font-size:.95rem;margin:10px 4px 2px;line-height:1.25}
+#pv small{display:block;color:var(--muted);font-size:.78rem;margin:0 4px 4px;font-weight:600}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(10,10,24,.86);display:none;align-items:center;justify-content:center;padding:16px}
+#lb.on{display:flex}
+.box{background:var(--card);border-radius:26px;width:min(1040px,100%);max-height:calc(100vh - 32px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);overflow:hidden}
+.stage{background:#0d0d1c;position:relative;display:flex;flex-direction:column}
+.sl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;flex:1;scrollbar-width:none}
+.sl::-webkit-scrollbar{display:none}
+.sl>div{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:10px}
+.sl img,.sl video{max-width:100%;max-height:calc(100vh - 80px);object-fit:contain;border-radius:10px}
+.dots{display:flex;gap:6px;justify-content:center;padding:10px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.3)}
+.dots i.on{background:#fff}
+.arw{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#17162B;font-size:1.3rem;cursor:pointer;display:grid;place-items:center}
+.arw.l{left:10px}.arw.r{right:10px}
+.info{padding:22px;overflow-y:auto;display:flex;flex-direction:column;gap:12px}
+.info h2{margin:0;font-size:1.35rem;font-weight:900;line-height:1.15}
+.cap{white-space:pre-wrap;font-size:.9rem;background:var(--soft-2);border-radius:16px;padding:14px;margin:0}
+.x{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#17162B;font-size:1.2rem;cursor:pointer}
+.pn{display:flex;gap:8px;margin-top:auto}
+.foot{color:var(--muted);font-size:.78rem;margin-top:22px;text-align:center}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.box{grid-template-columns:minmax(0,1fr);overflow-y:auto}.sl img,.sl video{max-height:62vh}.info{overflow:visible}}
+@media(max-width:700px){.day{min-height:64px;padding:5px;border-radius:12px}.ev span,.ev .fm{display:none}.ev{justify-content:center;background:none}.ev img{width:100%;height:auto;aspect-ratio:3/4}.mnav h2{min-width:0;font-size:1.1rem}.grid{gap:4px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><div class="logo">OAK</div><div><b>OAKBERRY SWITZERLAND</b><small id="handle">Content calendar</small></div></div>
+    <div class="pills">
+      <div class="pills" role="group" aria-label="View">
+        <button class="pill" id="v-month" data-v="month">Month</button>
+        <button class="pill" id="v-timeline" data-v="timeline">Timeline</button>
+        <button class="pill" id="v-list" data-v="list">List</button>
+      </div>
+      <button class="pill" id="theme" aria-label="Switch light or dark mode">Dark mode</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="c">
+      <h1>What's coming to <b>@oakberrych</b></h1>
+      <p>Every approved piece, on the day it goes live. Hover a piece to preview it, click or tap to open all slides and the caption.</p>
+      <div class="kp" id="kp"></div>
+    </div>
+    <button class="c next" id="next"></button>
+  </section>
+
+  <div class="bar">
+    <div class="mnav">
+      <button class="pill round" id="prev" aria-label="Previous month">‹</button>
+      <h2 id="mt"></h2>
+      <button class="pill round" id="nxt" aria-label="Next month">›</button>
+      <button class="pill" id="tod">Today</button>
+    </div>
+    <div class="legend" id="lg"></div>
+  </div>
+
+  <main id="view" aria-live="polite"><p class="foot">Loading the calendar…</p></main>
+  <p class="foot" id="upd"></p>
+</div>
+
+<div id="pv" aria-hidden="true"></div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Piece preview"></div>
+
+<script>
+{
+const FC={Reel:'#7267EF',Carousel:'#E0699B',Post:'#1E9E6A',Story:'#E59A2B'};
+const LANES=['Reel','Carousel','Post','Story'];
+const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const DW=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const today=iso(new Date());
+const nice=s=>{const d=parse(s);return DW[(d.getDay()+6)%7]+' '+d.getDate()+' '+MN[d.getMonth()].slice(0,3)};
+const fine=matchMedia('(hover:hover) and (pointer:fine)');
+let items=[],cur=new Date(),view='month',byId={},lbI=0;
+try{const t=localStorage.getItem('oakcal-theme');if(t==='dark')document.documentElement.dataset.mode='dark'}catch(e){}
+const setThemeLabel=()=>{$('theme').textContent=document.documentElement.dataset.mode==='dark'?'Light mode':'Dark mode'};
+setThemeLabel();
+$('theme').addEventListener('click',()=>{const r=document.documentElement;r.dataset.mode=r.dataset.mode==='dark'?'':'dark';try{localStorage.setItem('oakcal-theme',r.dataset.mode||'light')}catch(e){}setThemeLabel()});
+
+const status=it=>it.published||it.date<today?'<span class="st pub">Published</span>':'<span class="st">Scheduled</span>';
+const fmtTag=f=>`<span class="fm" style="color:${FC[f]||'var(--acai)'}">${esc((f||'').toUpperCase())}</span>`;
+
+function render(){
+  $('mt').textContent=MN[cur.getMonth()]+' '+cur.getFullYear();
+  for(const b of document.querySelectorAll('[data-v]'))b.setAttribute('aria-pressed',b.dataset.v===view);
+  $('lg').innerHTML=LANES.map(l=>`<span><i style="background:${FC[l]}"></i>${l}</span>`).join('');
+  const y=cur.getFullYear(),m=cur.getMonth();
+  const inMonth=items.filter(it=>{const d=parse(it.date);return d.getFullYear()===y&&d.getMonth()===m});
+  const feed=inMonth.filter(it=>it.format!=='Story').length;
+  $('kp').innerHTML=`<div><b>${inMonth.length}</b><span>pieces in ${MN[m]}</span></div><div><b>${feed}</b><span>feed posts &amp; reels</span></div><div><b>${inMonth.length-feed}</b><span>stories</span></div>`;
+  ({month,timeline,list})[view](y,m,inMonth);
+}
+function month(y,m){
+  const first=new Date(y,m,1),start=new Date(y,m,1-((first.getDay()+6)%7));
+  let h=DW.map(d=>`<div class="dow">${d}</div>`).join('');
+  for(let i=0;i<42;i++){
+    const d=new Date(start);d.setDate(start.getDate()+i);
+    if(i>=35&&d.getMonth()!==m)break;
+    const k=iso(d),evs=items.filter(it=>it.date===k);
+    h+=`<div class="day${d.getMonth()!==m?' out':''}${k===today?' today':''}"><span class="n">${d.getDate()}</span>${evs.map(it=>`<button class="ev" data-id="${esc(it.id)}" aria-label="${esc(it.format+': '+it.title)}"><img src="${esc(it.media[0].thumb)}" alt="" loading="lazy"><span>${fmtTag(it.format)}${esc(it.title)}</span></button>`).join('')}</div>`;
+  }
+  $('view').innerHTML=`<div class="grid">${h}</div>`;
+}
+function timeline(y,m){
+  const n=new Date(y,m+1,0).getDate();
+  let h=`<div class="tlg" style="grid-template-columns:110px repeat(${n},minmax(52px,1fr))"><div></div>`;
+  for(let d=1;d<=n;d++){const dt=new Date(y,m,d),we=[0,6].includes(dt.getDay());h+=`<div class="tlh${we?' we':''}${iso(dt)===today?' td':''}">${DW[(dt.getDay()+6)%7].slice(0,2)}<br>${d}</div>`}
+  for(const l of LANES){
+    h+=`<div class="lane"><i style="width:10px;height:10px;border-radius:50%;background:${FC[l]}"></i>${l}</div>`;
+    for(let d=1;d<=n;d++){const dt=new Date(y,m,d),k=iso(dt),we=[0,6].includes(dt.getDay());
+      const evs=items.filter(it=>it.date===k&&(it.format===l||(!LANES.includes(it.format)&&l==='Post')));
+      h+=`<div class="cellt${we?' we':''}">${evs.map(it=>`<button class="gd" data-id="${esc(it.id)}" aria-label="${esc(it.format+': '+it.title)}" style="outline:2px solid ${FC[l]}"><img src="${esc(it.media[0].thumb)}" alt="" loading="lazy"></button>`).join('')}</div>`}
+  }
+  $('view').innerHTML=`<div class="tl">${h}</div></div>`;
+}
+function list(y,m,inMonth){
+  if(!inMonth.length){$('view').innerHTML='<div class="c">Nothing scheduled this month yet.</div>';return}
+  const wk={};
+  for(const it of inMonth){const d=parse(it.date),mon=new Date(d);mon.setDate(d.getDate()-((d.getDay()+6)%7));(wk[iso(mon)]??=[]).push(it)}
+  $('view').innerHTML=Object.keys(wk).sort().map(k=>`<section class="wk"><h3>Week of ${esc(nice(k))}</h3><div class="lis">${wk[k].map(it=>`<button class="li" data-id="${esc(it.id)}"><img src="${esc(it.media[0].thumb)}" alt="" loading="lazy"><div><span class="d">${esc(nice(it.date))}</span>${fmtTag(it.format)}<b>${esc(it.title)}</b>${status(it)}</div></button>`).join('')}</div></section>`).join('');
+}
+function nextCard(){
+  const up=items.filter(it=>it.date>=today&&!it.published);
+  const it=up[0];
+  if(!it){$('next').style.display='none';return}
+  $('next').dataset.id=it.id;
+  $('next').innerHTML=`<img src="${esc(it.media[0].thumb)}" alt=""><div><small>NEXT ON THE FEED · ${esc(nice(it.date).toUpperCase())}</small><b>${esc(it.title)}</b><span class="tag">${esc(it.format)}</span></div>`;
+}
+/* hover preview (desktop) */
+let pvT;
+function showPv(el){
+  const it=byId[el.dataset.id];if(!it)return;
+  const m=it.media[0],pv=$('pv');
+  pv.innerHTML=`<div class="m">${m.video?`<video src="${esc(m.video)}" poster="${esc(m.img)}" muted autoplay loop playsinline></video>`:`<img src="${esc(m.img)}" alt="">`}</div><b>${esc(it.title)}</b><small>${esc(it.format)} · ${esc(nice(it.date))}${it.media.length>1?' · '+it.media.length+' slides':''}</small>`;
+  const r=el.getBoundingClientRect(),W=320,H=Math.min(innerHeight-24,(W-20)*(m.h/m.w)+80);
+  let x=r.right+12;if(x+W>innerWidth-12)x=r.left-W-12;if(x<12)x=12;
+  let yy=r.top+r.height/2-H/2;yy=Math.max(12,Math.min(innerHeight-H-12,yy));
+  pv.style.left=x+'px';pv.style.top=yy+'px';pv.classList.add('on');
+}
+function hidePv(){const pv=$('pv');pv.classList.remove('on');clearTimeout(pvT);pvT=setTimeout(()=>{if(!pv.classList.contains('on'))pv.innerHTML=''},150)}
+$('view').addEventListener('pointerover',e=>{if(!fine.matches)return;const el=e.target.closest('[data-id]');if(el)showPv(el)});
+$('view').addEventListener('pointerout',e=>{const el=e.target.closest('[data-id]');if(el&&!el.contains(e.relatedTarget))hidePv()});
+/* lightbox */
+function openLb(id){
+  hidePv();const it=byId[id];if(!it)return;lbI=items.indexOf(it);
+  const lb=$('lb');
+  lb.innerHTML=`<div class="box"><div class="stage"><button class="x" id="lbx" aria-label="Close">✕</button><div class="sl" id="sl">${it.media.map(m=>`<div>${m.video?`<video src="${esc(m.video)}" poster="${esc(m.img)}" controls playsinline preload="metadata"></video>`:`<img src="${esc(m.img)}" alt="">`}</div>`).join('')}</div>${it.media.length>1?`<button class="arw l" id="sp" aria-label="Previous slide">‹</button><button class="arw r" id="sn" aria-label="Next slide">›</button><div class="dots" id="dots">${it.media.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}</div>
+  <div class="info"><div>${fmtTag(it.format)}<h2>${esc(it.title)}</h2></div><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="st" style="background:var(--soft);color:var(--ink)">${esc(nice(it.date))}</span>${status(it)}${it.media.length>1?`<span class="st" style="background:var(--soft);color:var(--ink)">${it.media.length} slides</span>`:''}</div>${it.caption?`<p class="cap">${esc(it.caption)}</p>`:''}<div class="pn"><button class="pill" id="pp">‹ Previous piece</button><button class="pill" id="pnx">Next piece ›</button></div></div></div>`;
+  lb.classList.add('on');document.body.style.overflow='hidden';
+  const sl=$('sl'),go=d=>sl.scrollBy({left:d*sl.clientWidth,behavior:'smooth'});
+  $('sp')?.addEventListener('click',()=>go(-1));$('sn')?.addEventListener('click',()=>go(1));
+  sl.addEventListener('scroll',()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);document.querySelectorAll('#dots i').forEach((d,j)=>d.classList.toggle('on',j===i));sl.querySelectorAll('video').forEach((v,j)=>{if(j!==i)v.pause()})},{passive:true});
+  $('lbx').addEventListener('click',closeLb);
+  $('pp').addEventListener('click',()=>items[lbI-1]&&openLb(items[lbI-1].id));
+  $('pnx').addEventListener('click',()=>items[lbI+1]&&openLb(items[lbI+1].id));
+  $('lbx').focus();
+}
+function closeLb(){const lb=$('lb');lb.classList.remove('on');lb.innerHTML='';document.body.style.overflow=''}
+$('lb').addEventListener('click',e=>{if(e.target.id==='lb')closeLb()});
+addEventListener('keydown',e=>{if(!$('lb').classList.contains('on'))return;if(e.key==='Escape')closeLb();const sl=$('sl');if(e.key==='ArrowRight')sl?.scrollBy({left:sl.clientWidth,behavior:'smooth'});if(e.key==='ArrowLeft')sl?.scrollBy({left:-sl.clientWidth,behavior:'smooth'})});
+document.addEventListener('click',e=>{const el=e.target.closest('[data-id]');if(el&&!e.target.closest('#lb'))openLb(el.dataset.id)});
+for(const b of document.querySelectorAll('[data-v]'))b.addEventListener('click',()=>{location.hash=b.dataset.v});
+$('prev').addEventListener('click',()=>{cur=new Date(cur.getFullYear(),cur.getMonth()-1,1);render()});
+$('nxt').addEventListener('click',()=>{cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);render()});
+$('tod').addEventListener('click',()=>{cur=new Date();render()});
+const route=()=>{const h=location.hash.slice(1);view=['month','timeline','list'].includes(h)?h:(matchMedia('(max-width:700px)').matches?'list':'month');render()};
+addEventListener('hashchange',route);
+addEventListener('claude:export',e=>e.detail.setRows('#view',items.map(it=>({Date:it.date,Format:it.format,Title:it.title,Caption:it.caption}))));
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  items=d.items.filter(it=>it.media&&it.media.length).sort((a,b)=>a.date.localeCompare(b.date));
+  byId=Object.fromEntries(items.map(it=>[it.id,it]));
+  $('handle').textContent='Content calendar · '+(d.handle||'');
+  const u=new Date(d.updated);$('upd').textContent='Updated '+(isNaN(u)?d.updated:u.toLocaleString(undefined,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}));
+  nextCard();route();
+}).catch(()=>{$('view').innerHTML='<div class="c">The calendar could not load. Please refresh the page.</div>'});
+}
+</script>
+</body>
+</html>
